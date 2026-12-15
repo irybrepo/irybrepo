@@ -1,7 +1,7 @@
 ## QA Automation | Engineering portfolio
 
 Software Quality Assurance Engineer focused on E2E test automation, reliable monitoring tools.<br/>
-This guide provides an overview of open-source test automation frameworks, quality assurance engineering workflows.
+Explore open-source frameworks, API contract testing, CI/CD workflows below.
 
 ---
 
@@ -13,8 +13,8 @@ This guide provides an overview of open-source test automation frameworks, quali
   <img align="left" width="104" height="100" alt="QA-Hunter" src="https://github.com/user-attachments/assets/cd6d450c-8016-4d17-b936-1994e4a41d81" />
 </a>
 
-**QA Hunter tool.** A Python-based Telegram automation alert service that monitors remote QA roles across 18 platforms every two hours via GitHub Actions. Modular scrapers filter out duplicates and deliver instant notifications with persistent state tracking.  
-[Explore QA-Hunter &rsaquo;](https://github.com/irybrepo/QA-Hunter) &nbsp;&nbsp;&nbsp; [Open Telegram Channel &rsaquo;](https://t.me) &nbsp;&nbsp;&nbsp; [Roadmap &rsaquo;](https://github.com/users/irybrepo/projects/1)
+**QA Hunter tool.** A Python-based Telegram automation alert service that monitors QA roles across 18 platforms every two hours via GitHub Actions. Modular scrapers filter out duplicates and deliver instant notifications with persistent state tracking.  
+[Explore QA-Hunter &rsaquo;](https://github.com/irybrepo/QA-Hunter) &nbsp;&nbsp;&nbsp; [Open Telegram Channel &rsaquo;](https://t.me/qahunterapi) &nbsp;&nbsp;&nbsp; [Roadmap &rsaquo;](https://github.com/users/irybrepo/projects/1)
 
 <br clear="left"/>
 <br>
