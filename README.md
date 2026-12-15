@@ -10,7 +10,7 @@ Explore open-source frameworks, API testing, CI/CD workflows below.
 <br>
 
 <a href="https://github.com/irybrepo/QA-Hunter">
-  <img align="left" width="99" height="95" alt="QA-Hunter" src="https://github.com/user-attachments/assets/cd6d450c-8016-4d17-b936-1994e4a41d81" />
+  <img align="left" width="104" height="100" alt="QA-Hunter" src="https://github.com/user-attachments/assets/cd6d450c-8016-4d17-b936-1994e4a41d81" />
 </a>
 
 **QA-Hunter.** Automated job aggregator and Telegram alert service for remote QA positions. Built with Python and GitHub Actions to monitor 18 hiring platforms and deliver filtered notifications with state tracking.  
@@ -41,4 +41,4 @@ Explore open-source frameworks, API testing, CI/CD workflows below.
 ### Take a Tour
 
 **Explore code.** Browse all repositories, architecture notes, active issues on [GitHub &rsaquo;](https://github.com/irybrepo)  
-**Manual QA artifacts.** Review test documentation, bug reports, checklists in [Google Drive Portfolio &rsaquo;](https://github.com/irybrepo/QA-Hunter/issues)
+**Manual QA artifacts.** Review test documentation, bug reports, checklists in [Portfolio &rsaquo;](https://github.com/irybrepo/QA-Hunter/issues)
