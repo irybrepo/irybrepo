@@ -10,7 +10,7 @@ Explore open-source frameworks, API testing, CI/CD workflows below.
 <br>
 
 <a href="https://github.com/irybrepo/QA-Hunter">
-  <img align="left" width="90" height="90" alt="QA-Hunter" src="https://github.com/user-attachments/assets/cc1e0c63-930c-4fd9-a015-33756be9e86b" />
+  <img align="left" width="100" height="100" alt="QA-Hunter" src="https://github.com/user-attachments/assets/cc1e0c63-930c-4fd9-a015-33756be9e86b" />
 </a>
 
 **QA-Hunter.** Automated job aggregator and Telegram alert service for remote QA positions. Built with Python and GitHub Actions to monitor 18 hiring platforms and deliver filtered notifications with state tracking.  
@@ -20,7 +20,7 @@ Explore open-source frameworks, API testing, CI/CD workflows below.
 <br>
 
 <a href="https://github.com/irybrepo/qa-automation-portfolio">
-  <img align="left" width="90" height="90" alt="QA Automation Portfolio" src="https://github.com/user-attachments/assets/d5d90fe3-c525-4fd8-bdaf-8ddc4305b636" />
+  <img align="left" width="100" height="100" alt="QA Automation Portfolio" src="https://github.com/user-attachments/assets/d5d90fe3-c525-4fd8-bdaf-8ddc4305b636" />
 </a>
 
 **Automation Portfolio.** End-to-end UI and REST API test automation framework built with Playwright and TypeScript. Combines Page Object Model with custom fixtures, network mocking, Zod contract validation, Docker execution.  
