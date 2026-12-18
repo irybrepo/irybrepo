@@ -40,5 +40,5 @@ Explore open-source frameworks, API testing, CI/CD workflows below.
 
 ### Take a Tour
 
-**Explore code.** Browse all repositories, architecture notes, active issues on [GitHub &rsaquo;](https://github.com/irybrepo)  
-**Manual QA artifacts.** Review test documentation, bug reports in [Portfolio &rsaquo;](https://github.com/irybrepo/QA-Hunter/issues)
+**Explore code.** Browse all repositories, architecture notes, active issues on [GitHub &rsaquo;](https://github.com/irybrepo?tab=repositories)  
+**QA artifacts.** Review test documentation, bug reports in [Portfolio &rsaquo;](https://github.com/irybrepo/QA-Hunter/issues)
